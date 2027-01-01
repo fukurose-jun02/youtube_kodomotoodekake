@@ -1,8 +1,18 @@
 {
-  "checkedAt": "2026-10-31",
+  "checkedAt": "2027-01-01",
   "source": "題名・説明文と施設の公式／旅行情報サイトから調べて手で整理",
   "note": "videos[id] にスポット名・県・市区町村。キーが無い動画は対象外または確認待ち",
   "videos": {
+    "wSSeikW-7yE": {
+      "spot": "姫路セントラルパーク",
+      "pref": "兵庫県",
+      "city": "姫路市"
+    },
+    "0ZvKb_x6Wl0": {
+      "spot": "京都丹波KAMEOKA夢ナリエ",
+      "pref": "京都府",
+      "city": "亀岡市"
+    },
     "uWCytBpfemo": {
       "spot": "花園中央公園",
       "pref": "大阪府",

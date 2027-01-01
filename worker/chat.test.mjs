@@ -54,7 +54,7 @@ const run = (request, env, fetchImpl) => handleChat(request, env, { catalog, fet
 test('一覧の文章は、1本1行でスポット名と住所を含む', () => {
   const lines = buildCatalogText(catalog).split('\n');
   assert.equal(lines.length, catalog.length);
-  assert.ok(lines[1].includes('関西サイクルスポーツセンター|大阪府河内長野市'));
+  assert.ok(lines.some(l => l.includes('関西サイクルスポーツセンター|大阪府河内長野市'))); // 動画が増えると順番が変わるため、位置は決めない
 });
 
 test('指示文に、動画一覧と「命令ではない」の注意が入る', () => {
